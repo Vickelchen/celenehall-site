@@ -243,8 +243,7 @@ var V={
  jam:{src:"media/jam.mp4",poster:"img/jam.jpg",t:"Enjoying Jamaica",ar:.5625},
  run:{src:"media/run.mp4",poster:"img/run.jpg",t:"Runway",ar:.5625},
  gown:{src:"media/gown.mp4",poster:"img/gown.jpg",t:"Runway evening",ar:.566},
- gym:{src:"media/gym.mp4",poster:"img/gym.jpg",t:"Gym",ar:.5625},
- pepsi:{src:"media/pepsi.mp4",poster:"img/pepsi.jpg",t:"Miss Universe x Pepsi",ar:.6355}
+ gym:{src:"media/gym.mp4",poster:"img/gym.jpg",t:"Gym",ar:.5625}
 };
 function tile(k){
   var v=V[k],b=document.createElement("button");
@@ -258,7 +257,7 @@ function tile(k){
 }
 function fill(id,keys){var el=document.getElementById(id);el.dataset.n=keys.length;keys.forEach(function(k){el.appendChild(tile(k))})}
 fill("rowA",["reel","night","red","horse","gym"]);
-fill("rowC",["nat","jam","run","gown","pepsi"]);
+fill("rowC",["nat","jam","run","gown"]);
 fill("rowB",["rio","falls","boston","beach"]);
 
 var dlg=document.getElementById("dlg"),vid=document.getElementById("vid");
