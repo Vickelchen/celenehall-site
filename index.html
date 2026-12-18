@@ -54,7 +54,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .nav .book{border:1px solid currentColor;padding:10px 18px}
 .nav:not(.solid){background:linear-gradient(rgba(18,12,9,.5),rgba(18,12,9,0))}
 .nav.solid{background:rgba(251,248,245,.96);color:#1B1714;box-shadow:0 1px 0 var(--line)}
-@media(max-width:700px){.nav ul{gap:16px}.nav .book{padding:9px 14px}}
+@media(max-width:700px){.nav li.hide{display:none}.nav ul{gap:16px}.nav .book{padding:9px 14px}}
 
 /* video opening */
 .vhero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;background:#1B1310;color:#fff;overflow:hidden}
@@ -169,6 +169,7 @@ dialog .box{background:#000}
   <div class="wrap">
     <a class="name" href="#top">Celene Hall</a>
     <ul>
+      <li class="hide"><a href="#about">About</a></li>
       <li><a href="art/">Art</a></li>
       <li><a class="book" href="#book">Book Celene</a></li>
     </ul>

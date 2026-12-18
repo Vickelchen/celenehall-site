@@ -28,7 +28,7 @@ a{color:inherit}
 .nav li a:hover,.nav li a[aria-current]{border-color:rgba(255,255,255,.8)}
 .nav .book{border:1px solid rgba(255,255,255,.75);padding:10px 18px}
 .nav .book:hover{background:rgba(255,255,255,.14)}
-@media(max-width:700px){.nav ul{gap:16px}}
+@media(max-width:700px){.nav li.hide{display:none}.nav ul{gap:16px}}
 
 .top{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#0d0b0a}
 .top video,.top img.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -53,6 +53,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
   <div class="wrap">
     <a class="name" href="../">Celene Hall</a>
     <ul>
+      <li class="hide"><a href="../#about">About</a></li>
       <li><a href="./" aria-current="page">Art</a></li>
       <li><a class="book" href="#enquire">Enquire</a></li>
     </ul>
