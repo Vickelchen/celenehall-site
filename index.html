@@ -104,6 +104,7 @@ h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,4.6vw,68px);l
 .rail.tall::-webkit-scrollbar{display:none}
 .rail.tall .tile{flex:0 0 clamp(220px,21vw,320px);aspect-ratio:9/16;scroll-snap-align:start}
 .rail.tall .tile.reel{aspect-ratio:9/16}
+@media(min-width:901px){.rail.tall[data-n="4"] .tile{flex:1 1 0;min-width:0}}
 .rail.wide{grid-template-columns:repeat(2,1fr)}
 .rail.wide .tile{aspect-ratio:16/9}
 
