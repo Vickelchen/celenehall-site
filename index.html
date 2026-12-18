@@ -42,6 +42,20 @@ a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
+
+/* top nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;padding-top:env(safe-area-inset-top,0px);color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav a{text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.nav .name{font-family:var(--display);font-size:20px;letter-spacing:0;text-transform:none}
+.nav ul{display:flex;gap:clamp(20px,3vw,40px);list-style:none;margin:0;padding:0;align-items:center}
+.nav li a{padding:8px 0;border-bottom:1px solid transparent}
+.nav li a:hover{border-color:currentColor}
+.nav .book{border:1px solid currentColor;padding:10px 18px}
+.nav:not(.solid){background:linear-gradient(rgba(18,12,9,.5),rgba(18,12,9,0))}
+.nav.solid{background:rgba(251,248,245,.96);color:#1B1714;box-shadow:0 1px 0 var(--line)}
+@media(max-width:700px){.nav li.hide{display:none}}
+
 /* video opening */
 .vhero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;background:#1B1310;color:#fff;overflow:hidden}
 .hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -151,7 +165,19 @@ dialog .box{background:#000}
 </head>
 <body>
 
-<header class="vhero">
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="#top">Celene Hall</a>
+    <ul>
+      <li class="hide"><a href="#films">Films</a></li>
+      <li class="hide"><a href="#about">About</a></li>
+      <li class="hide"><a href="#book">Contact</a></li>
+      <li><a class="book" href="#book">Book</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="vhero" id="top">
   <video id="hv" class="hv" muted loop playsinline autoplay aria-hidden="true"></video>
   <div class="vshade"></div>
   <div class="wrap vin">
@@ -164,7 +190,7 @@ dialog .box{background:#000}
   </div>
 </header>
 
-<div class="band">
+<div class="band" id="about">
   <div class="wrap">
     <div class="duo2">
       <img class="portrait" src="img/headshot.jpg" alt="Celene Hall" width="1122" height="1402" data-rv>
@@ -180,7 +206,7 @@ dialog .box{background:#000}
 </div>
 
 <div class="wrap">
-  <section class="row">
+  <section class="row" id="films">
     <div class="head" data-rv><div><p class="eyebrow">Campaign films</p><h2>Shot for the camera</h2></div>
       <div class="arrows"><button class="arr" type="button" data-rail="rowA" data-dir="-1" aria-label="Previous films">&#8249;</button><button class="arr" type="button" data-rail="rowA" data-dir="1" aria-label="Next films">&#8250;</button></div></div>
     <div class="rail tall bleed" id="rowA" data-rv></div>
@@ -220,6 +246,9 @@ dialog .box{background:#000}
   <div class="dtitle"><button class="close" id="dc" type="button">Close</button></div>
 </dialog>
 
+<script>
+(function(){var n=document.getElementById("nav"),h=document.getElementById("top");function u(){n.classList.toggle("solid",h.getBoundingClientRect().bottom<80)}u();addEventListener("scroll",u,{passive:true});addEventListener("resize",u)})();
+</script>
 <script>
 (function(){var v=document.getElementById("hv");if(!v)return;var mob=matchMedia("(max-width:900px)").matches;v.poster=mob?"img/reel.jpg":"img/falls.jpg";if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;v.src=mob?"media/hero_m.mp4":"media/hero_d.mp4";v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})})();
 (function(){function look(){try{document.documentElement.setAttribute("data-look",location.hash==="#espresso"?"espresso":"")}catch(x){}}look();addEventListener("hashchange",look)})();
