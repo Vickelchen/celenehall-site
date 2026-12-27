@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Commission an Original Artwork | Celene Hall</title>
+<link rel="canonical" href="https://officialcelenehall.com/art/commission/">
+<meta name="description" content="Commission an original artwork by Celene Hall.">
+<meta name="theme-color" content="#FBF8F5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Inter:wght@300;400&display=swap">
+<style>
+:root{--ink:#14110F;--paper:#FBF8F5;--muted:#4a413a;--soft:#8a7f75;--display:'Bodoni Moda','Didot',Georgia,serif;--body:'Inter','Helvetica Neue',Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+body{position:relative;background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+:focus-visible{outline:2px solid #A24B2A;outline-offset:3px}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.nav{position:absolute;inset:0 0 auto 0;z-index:5;padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav a{text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;color:var(--ink)}
+.nav .name{font-family:var(--display);font-size:20px;letter-spacing:0;text-transform:none;color:#fff}
+.nav ul{display:flex;gap:clamp(20px,3vw,40px);list-style:none;margin:0;padding:0;align-items:center}
+.nav li a{padding:8px 0;border-bottom:1px solid transparent}
+.nav li a:hover{border-color:var(--ink)}
+main{flex:1}
+main .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:100%}
+.pic{background:url(../../img/art_d.jpg) 68% 45%/cover;min-height:360px}
+.col{padding:clamp(96px,10vw,140px) clamp(24px,5vw,80px) 72px}
+h1{margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(38px,4.6vw,64px);line-height:1.06;text-wrap:balance}
+.intro{margin-bottom:44px}
+.intro p{margin:24px 0 0;max-width:42ch;color:var(--muted);font-size:17px}
+.fields>.f:first-child{margin-top:0}
+.f{margin-top:26px}
+label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#5b514a}
+.opt{text-transform:none;letter-spacing:0;font-size:12px;color:var(--soft)}
+input,textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;color:var(--ink);font:300 16px/1.5 var(--body);padding:10px 0;margin-top:2px}
+textarea{resize:vertical;min-height:96px}
+input:focus,textarea:focus{outline:none;border-bottom-width:2px}
+.hint{display:block;margin-top:6px;font-size:12px;color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.go{margin-top:36px;width:100%;background:var(--ink);color:var(--paper);border:0;border-radius:0;font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:17px 22px;cursor:pointer}
+.go:hover{background:#2a2420}
+.go:disabled{opacity:.5;cursor:default}
+.msg{margin:18px 0 0;font-size:14px;color:var(--muted)}
+.done .fields,.done .go{display:none}
+.done .msg{font-family:var(--display);font-style:italic;font-size:clamp(24px,2.6vw,32px);line-height:1.25;color:var(--ink);margin:0}
+.hp{display:none}
+footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5b514a;border-top:1px solid #e4dcd2}
+@media(max-width:820px){main .grid{grid-template-columns:minmax(0,1fr)}.pic{min-height:220px}.col{padding-top:44px}.two{grid-template-columns:1fr}.nav .hide{display:none}.nav a{color:#fff}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="../../">Celene Hall</a>
+    <ul>
+      <li class="hide"><a href="../../#about">About</a></li>
+      <li><a href="../">Art</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <div class="grid">
+    <div class="pic" role="img" aria-label="Celene drawing a hummingbird in white pencil on dark paper"></div>
+    <div class="col">
+      <div class="intro">
+        <h1>Commission an Original Artwork</h1>
+        <p>Interested in having a piece created especially for you? I welcome commission enquiries from individuals, collectors and organisations.</p>
+        <p>Share your vision below, and let's explore what we can create together.</p>
+      </div>
+      <form id="cform" action="https://api.web3forms.com/submit" method="post" aria-label="Commission enquiry form">
+        <input type="hidden" name="access_key" value="c3b56646-7d7b-4a9d-8156-e5eda20497ad">
+        <input type="hidden" name="subject" value="Commission enquiry from officialcelenehall.com">
+        <input type="hidden" name="from_name" value="Celene Hall website">
+        <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+        <div class="fields">
+          <div class="f"><label for="n">Full name</label><input id="n" name="name" type="text" autocomplete="name" required></div>
+          <div class="f"><label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+          <div class="f"><label for="c">Country of residence</label><input id="c" name="country" type="text" autocomplete="country-name" required></div>
+          <div class="f"><label for="d">Description of the desired artwork</label><textarea id="d" name="description" required></textarea></div>
+          <div class="two">
+            <div class="f"><label for="m">Preferred medium <span class="opt">optional</span></label><input id="m" name="medium" type="text"></div>
+            <div class="f"><label for="s">Approximate dimensions <span class="opt">optional</span></label><input id="s" name="dimensions" type="text"></div>
+          </div>
+          <div class="two">
+            <div class="f"><label for="b">Estimated budget <span class="opt">optional</span></label><input id="b" name="budget" type="text"><span class="hint">Please include the currency.</span></div>
+            <div class="f"><label for="w">Desired completion date <span class="opt">optional</span></label><input id="w" name="completion_date" type="text"></div>
+          </div>
+          <div class="f"><label for="a">Additional information <span class="opt">optional</span></label><textarea id="a" name="additional_information"></textarea></div>
+        </div>
+        <button class="go" type="submit">Submit Commission Enquiry</button>
+        <p class="msg" id="cmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Celene Hall &middot; Jamaica</div></footer>
+<script>
+(function(){
+  var f=document.getElementById("cform"),m=document.getElementById("cmsg");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var b=f.querySelector(".go");b.disabled=true;m.textContent="";
+    fetch(f.action,{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
+    .then(function(r){return r.json()})
+    .then(function(j){
+      if(!j.success)throw new Error("fail");
+      f.classList.add("done");m.textContent="Thank you. Your enquiry has been sent to Celene.";
+      f.scrollIntoView({behavior:"smooth",block:"center"});
+    }).catch(function(){
+      b.disabled=false;m.textContent="That did not send. Please try again, or write to info@officialcelenehall.com.";
+    });
+  });
+})();
+</script>
+</body>
+</html>

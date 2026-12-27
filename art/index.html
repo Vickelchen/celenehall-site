@@ -68,7 +68,7 @@ h1{margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-si
 .pop.done .row,.pop.done h2{display:none}
 .pop.done .msg{font-family:var(--display);font-style:italic;font-size:26px;line-height:1.3;color:var(--ink);padding:6px 28px 6px 0}
 @media(max-width:600px){.pop[open]{grid-template-columns:1fr}.pop .pic{min-height:150px}.pop form{padding:32px 28px 30px}}
-.linklike{background:none;border:0;border-radius:0;padding:0;margin-top:14px;color:var(--paper);font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:underline;text-underline-offset:6px;cursor:pointer}
+.linklike{display:inline-block;background:none;border:0;border-radius:0;padding:0;margin-top:14px;color:var(--paper);font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:underline;text-underline-offset:6px;cursor:pointer}
 footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-top:1px solid #2a2420}
 @media(prefers-reduced-motion:reduce){h1{animation:none}}
 </style>
@@ -80,7 +80,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
     <ul>
       <li class="hide"><a href="../#about">About</a></li>
       <li><a href="./" aria-current="page">Art</a></li>
-      <li><a class="book" href="#enquire">Own a Piece</a></li>
+      <li><a class="book" href="commission/">Own a Piece</a></li>
     </ul>
   </div>
 </nav>
@@ -96,7 +96,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 <section class="after" id="enquire">
   <div class="wrap">
     <div><p class="soon">More work coming soon.</p><button class="linklike" id="reopen" type="button">Join the list</button></div>
-    <p class="ask">Art is sold directly by Celene. For commissions and original work, write to <a href="mailto:info@officialcelenehall.com">info@officialcelenehall.com</a>.</p>
+    <div><p class="ask">Art is sold directly by Celene. For commissions and original work, write to <a href="mailto:info@officialcelenehall.com">info@officialcelenehall.com</a>.</p><a class="linklike" href="commission/">Commission an artwork</a></div>
   </div>
 </section>
 <dialog class="pop" id="pop" aria-labelledby="pt" tabindex="-1">
