@@ -45,6 +45,7 @@ h1{margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-si
 .work :focus-visible{outline-color:#A24B2A}
 .pair{--h:min(88svh,1000px);--g:clamp(10px,2.2vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:var(--g);max-width:calc(var(--h)*1.0289 + var(--g));margin-inline:auto}
 .grp{margin-top:clamp(64px,9vw,130px)}
+.grp+.grp{margin-top:clamp(40px,5vw,72px)}
 .grp h2{margin:0 0 clamp(20px,3vw,36px);text-align:center;font:400 12px var(--body);letter-spacing:.22em;text-transform:uppercase;color:#6b6058}
 .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(14px,2.4vw,34px)}
 .row figure{margin:0;flex:0 1 calc(33.333% - 24px);min-width:0}
@@ -134,11 +135,11 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
     <p class="yr yr3">Gesso, charcoal and graphite on canvas</p>
     <p class="yr yr3">6 &times; 3 ft each</p>
     <p class="yr yr3 sd">Sold</p>
-    <div class="grp"><h2>Scribble on paper</h2><div class="row">
+    <div class="grp"><div class="row">
       <figure><button class="z" type="button"><img loading="lazy" src="../img/art/bust-framed.jpg" width="1462" height="2200" alt="Framed scribble drawing of a head and shoulders in black pen on white paper"></button><figcaption><span class="t">Inward</span><span class="d">2022</span><span class="d">Charcoal on Bristol</span><span class="d">18 &times; 32 in</span><span class="d sd">Sold</span></figcaption></figure>
       <figure><button class="z" type="button"><img loading="lazy" src="../img/art/profile-framed.jpg" width="1483" height="2200" alt="Framed scribble drawing of a face in profile in black pen on white paper"></button><figcaption><span class="t">Lament</span><span class="d">2022</span><span class="d">Charcoal on Bristol</span><span class="d">18 &times; 32 in</span><span class="d sd">Sold</span></figcaption></figure>
     </div></div>
-    <div class="grp"><h2>White on black</h2><div class="row">
+    <div class="grp"><div class="row">
       <figure><button class="z" type="button"><img loading="lazy" src="../img/art/white-profile.jpg" width="1290" height="1613" alt="White pencil drawing of a face in profile on black paper"></button><figcaption><span class="t">To Live</span><span class="d">2022</span><span class="d">White charcoal on Artagain</span><span class="d">9 &times; 12 in</span><span class="d sd">Sold</span></figcaption></figure>
       <figure><button class="z" type="button"><img loading="lazy" src="../img/art/cello.jpg" width="1769" height="2200" alt="White pencil drawing of a double bass player on black paper"></button><figcaption><span class="t">Ponder</span><span class="d">2023</span><span class="d">White charcoal on Artagain</span><span class="d">8 &times; 10 in</span><span class="d sd">Sold</span></figcaption></figure>
       <figure><button class="z" type="button"><img loading="lazy" src="../img/art/done-talk.jpg" width="1290" height="1676" alt="White pencil drawing of a face in profile, loosely scribbled, on black paper"></button><figcaption><span class="t">Done Talk</span><span class="d">2023</span><span class="d">White charcoal on Artagain</span><span class="d">8 &times; 10 in</span><span class="d sd">Sold</span></figcaption></figure>
