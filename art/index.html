@@ -69,12 +69,16 @@ h1{margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-si
 .lb:focus{outline:none}
 .lb .x{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));width:44px;height:44px;background:none;border:0;border-radius:0;color:var(--paper);font:300 28px/1 var(--body);cursor:pointer}
 
-.after{padding-block:clamp(48px,7vw,96px);border-top:1px solid #2a2420}
-.after .wrap{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between;align-items:flex-end}
+.after{padding-block:clamp(56px,8vw,110px);border-top:1px solid #2a2420}
 .after p{margin:0}
-.soon{font-family:var(--display);font-size:clamp(22px,2.4vw,34px);font-style:italic}
-.ask{max-width:46ch;color:var(--muted);font-size:15px}
-.ask a{color:var(--paper);text-underline-offset:4px}
+.cth{margin:0 0 clamp(28px,4vw,52px);font:400 12px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px clamp(32px,6vw,96px);align-items:start}
+.soon{font-family:var(--display);font-size:clamp(24px,2.6vw,36px);font-style:italic;line-height:1.2}
+.cr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.lab{margin-bottom:10px!important;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.cr a{display:inline-block;font-size:15px;color:var(--paper);text-decoration:none;border-bottom:1px solid rgba(251,248,245,.45);padding-bottom:3px;overflow-wrap:anywhere}
+.cr a:hover{border-color:var(--paper)}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}.cr{grid-template-columns:1fr}}
 
 
 .pop{margin:auto;width:min(860px,calc(100vw - 32px));padding:0;background:var(--paper);color:var(--ink);border:0;border-radius:0;overflow:hidden}
@@ -150,10 +154,17 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 </section>
 <dialog class="lb" id="lb" tabindex="-1" aria-label="Enlarged artwork"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><img id="lbimg" alt=""></dialog>
 
-<section class="after" id="enquire">
+<section class="after" id="enquire" aria-labelledby="ct">
   <div class="wrap">
-    <div><p class="soon">More work coming soon.</p><button class="linklike" id="reopen" type="button">Join the list</button></div>
-    <div><p class="ask">Art is sold directly by Celene. For commissions and original work, write to <a href="mailto:info@officialcelenehall.com">info@officialcelenehall.com</a>.</p><a class="linklike" href="commission/">Commission an artwork</a></div>
+    <h2 id="ct" class="cth">Contact</h2>
+    <div class="cgrid">
+      <div class="cl"><p class="soon">Be the first to see new work.</p><button class="linklike" id="reopen" type="button">Join the list</button></div>
+      <div class="cr">
+        <div><p class="lab">Enquiries</p><a href="mailto:info@officialcelenehall.com">info@officialcelenehall.com</a></div>
+        <div><p class="lab">Commissions</p><a href="commission/">Request a commission</a></div>
+        <div><p class="lab">Instagram</p><a href="https://www.instagram.com/celenehall_art/" target="_blank" rel="noopener">@celenehall_art</a></div>
+      </div>
+    </div>
   </div>
 </section>
 <dialog class="pop" id="pop" aria-labelledby="pt" tabindex="-1">
