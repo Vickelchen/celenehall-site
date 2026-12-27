@@ -133,7 +133,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
   document.getElementById("popx").addEventListener("click",function(){d.close()});
   document.getElementById("reopen").addEventListener("click",open);
   var t=seen();
-  if(!t||Date.now()-Number(t)>2592000000){setTimeout(open,7000)}
+  if(!t||Date.now()-Number(t)>2592000000||/[?&]popup/.test(location.search)){setTimeout(open,1000)}
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var b=f.querySelector(".go");b.disabled=true;m.textContent="";
