@@ -40,9 +40,10 @@ h1{margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-si
 
 
 .work{background:#EEEAE4;color:#14110F;padding-block:clamp(56px,8vw,120px)}
-.work button.z{display:block;width:100%;padding:0;margin:0;background:none;border:0;border-radius:0;cursor:zoom-in;line-height:0}
+.work button.z{position:relative;display:block;width:100%;padding:0;margin:0;background:none;border:0;border-radius:0;cursor:zoom-in;line-height:0}
 .work img{display:block;width:100%;height:auto;border:1px solid #cfc8bf}
 .work :focus-visible{outline-color:#A24B2A}
+.work button.sold::after{content:"Sold";position:absolute;left:0;right:0;bottom:0;padding:11px 0 10px;background:rgba(20,17,15,.5);color:#EEEAE4;font-family:var(--body,Inter,sans-serif);font-size:11px;line-height:1;letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;text-align:center;pointer-events:none}
 .pair{--h:min(88svh,1000px);--g:clamp(10px,2.2vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:var(--g);max-width:calc(var(--h)*1.0289 + var(--g));margin-inline:auto}
 .grp{margin-top:clamp(64px,9vw,130px)}
 .grp h2{margin:0 0 clamp(20px,3vw,36px);text-align:center;font:400 12px var(--body);letter-spacing:.22em;text-transform:uppercase;color:#6b6058}
@@ -123,25 +124,25 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 <section class="work" aria-label="Selected work">
   <div class="wrap">
     <div class="pair">
-      <button class="z" type="button"><img src="../img/art/pair-left-framed.jpg" width="1237" height="2400" alt="Left panel of a two-panel drawing: a standing figure with raised hands, white on black paper"></button>
-      <button class="z" type="button"><img src="../img/art/pair-right-framed.jpg" width="1237" height="2400" alt="Right panel of a two-panel drawing: a figure reaching out a hand, white on black paper"></button>
+      <button class="z sold" type="button"><img src="../img/art/pair-left-framed.jpg" width="1237" height="2400" alt="Left panel of a two-panel drawing: a standing figure with raised hands, white on black paper"></button>
+      <button class="z sold" type="button"><img src="../img/art/pair-right-framed.jpg" width="1237" height="2400" alt="Right panel of a two-panel drawing: a figure reaching out a hand, white on black paper"></button>
     </div>
     <p class="ttl">Effete</p>
     <p class="yr yr2">Gesso, charcoal and graphite on canvas</p>
     <p class="yr yr3">6 &times; 3 ft each</p>
     <p class="yr yr3">2021</p>
     <div class="grp"><h2>Scribble on paper</h2><div class="row">
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/bust-framed.jpg" width="1462" height="2200" alt="Framed scribble drawing of a head and shoulders in black pen on white paper"></button><figcaption>2022</figcaption></figure>
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/profile-framed.jpg" width="1483" height="2200" alt="Framed scribble drawing of a face in profile in black pen on white paper"></button><figcaption>2022</figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/bust-framed.jpg" width="1462" height="2200" alt="Framed scribble drawing of a head and shoulders in black pen on white paper"></button><figcaption><span class="t">Inward</span><span class="d">2022</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/profile-framed.jpg" width="1483" height="2200" alt="Framed scribble drawing of a face in profile in black pen on white paper"></button><figcaption><span class="t">Lament</span><span class="d">2022</span></figcaption></figure>
     </div></div>
     <div class="grp"><h2>White on black</h2><div class="row">
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/white-profile.jpg" width="1290" height="1613" alt="White pencil drawing of a face in profile on black paper"></button><figcaption><span class="t">To Live</span><span class="d">White charcoal on Artagain</span><span class="d">9 &times; 12 in</span><span class="d">2022</span></figcaption></figure>
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/cello.jpg" width="1769" height="2200" alt="White pencil drawing of a double bass player on black paper"></button><figcaption><span class="d">White charcoal on Artagain</span><span class="d">2023</span></figcaption></figure>
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/done-talk.jpg" width="1290" height="1676" alt="White pencil drawing of a face in profile, loosely scribbled, on black paper"></button><figcaption><span class="t">Done Talk</span><span class="d">White charcoal on Artagain</span><span class="d">2023</span></figcaption></figure>
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/sonder.jpg" width="848" height="1283" alt="White charcoal drawing on black paper of a single eye seen through a narrow slit of light"></button><figcaption><span class="t">Sonder</span><span class="d">White charcoal on Artagain</span><span class="d">9 &times; 12 in</span><span class="d">2020</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/white-profile.jpg" width="1290" height="1613" alt="White pencil drawing of a face in profile on black paper"></button><figcaption><span class="t">To Live</span><span class="d">White charcoal on Artagain</span><span class="d">9 &times; 12 in</span><span class="d">2022</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/cello.jpg" width="1769" height="2200" alt="White pencil drawing of a double bass player on black paper"></button><figcaption><span class="d">White charcoal on Artagain</span><span class="d">2023</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/done-talk.jpg" width="1290" height="1676" alt="White pencil drawing of a face in profile, loosely scribbled, on black paper"></button><figcaption><span class="t">Done Talk</span><span class="d">White charcoal on Artagain</span><span class="d">2023</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/sonder.jpg" width="848" height="1283" alt="White charcoal drawing on black paper of a single eye seen through a narrow slit of light"></button><figcaption><span class="t">Sonder</span><span class="d">White charcoal on Artagain</span><span class="d">6 &times; 9 in</span><span class="d">2020</span></figcaption></figure>
     </div></div>
     <div class="grp"><h2>Charcoal portraits</h2><div class="row">
-      <figure><button class="z" type="button"><img loading="lazy" src="../img/art/sorrow.jpg" width="1130" height="858" alt="Charcoal portrait of a face resting on its side"></button><figcaption><span class="t">Sorrow Takes a Seat</span><span class="d">Graphite</span><span class="d">9 &times; 12 in</span><span class="d">2020</span></figcaption></figure>
+      <figure><button class="z sold" type="button"><img loading="lazy" src="../img/art/sorrow.jpg" width="1130" height="858" alt="Charcoal portrait of a face resting on its side"></button><figcaption><span class="t">Sorrow Takes a Seat</span><span class="d">Graphite</span><span class="d">9 &times; 12 in</span><span class="d">2020</span></figcaption></figure>
     </div></div>
     <div class="grp"><h2>Mural</h2><div class="mural">
       <button class="z" type="button"><img loading="lazy" src="../img/art/mural.jpg" width="1110" height="835" alt="A kitchen-themed chalk mural covering a black wall, with the artist drawing on it"></button>
