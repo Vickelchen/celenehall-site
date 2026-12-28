@@ -104,15 +104,30 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 .ah{padding:calc(140px + env(safe-area-inset-top,0px)) 0 clamp(40px,6vw,72px)}
 .ah h1{max-width:none;font-size:clamp(38px,5vw,72px)}
 .back{display:inline-block;margin-top:22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-underline-offset:6px}
+
+.nav.solid{background:rgba(20,17,15,.94)}
+.nav .menu{display:none;background:none;border:0;border-radius:0;color:#fff;font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:10px 0;cursor:pointer}
+.nav li a[aria-current="true"]{border-color:rgba(255,255,255,.8)}
+#work,#about,#enquire{scroll-margin-top:68px}
+@media(max-width:700px){
+.nav .menu{display:block}
+.nav ul{position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px;padding:90px max(28px,env(safe-area-inset-left,0px)) 40px;background:#14110F;visibility:hidden;opacity:0;transition:opacity .25s}
+.nav.open ul{visibility:visible;opacity:1}
+.nav li.hide{display:list-item}
+.nav ul a{font-family:var(--display);font-style:italic;font-size:34px;letter-spacing:0;text-transform:none;font-weight:400}
+.nav ul .book{font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;font-style:normal}
+}
 </style>
 </head>
 <body>
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="name" href="../../">Celene Hall</a>
-    <ul>
-      <li class="hide"><a href="../#about">About</a></li>
-      <li><a href="../" aria-current="page">Art</a></li>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlist">Menu</button>
+    <ul id="navlist">
+      <li><a href="../#work">Work</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#enquire">Contact</a></li>
       <li><a class="book" href="../commission/">Own a Piece</a></li>
     </ul>
   </div>
@@ -145,6 +160,23 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
   });
   d.addEventListener("click",function(){d.close()});
   d.addEventListener("close",function(){im.removeAttribute("src")});
+})();
+</script>
+<script>
+(function(){
+  var n=document.querySelector(".nav"),m=n.querySelector(".menu");
+  function sol(){n.classList.toggle("solid",scrollY>40)}sol();addEventListener("scroll",sol,{passive:true});
+  function set(o){n.classList.toggle("open",o);m.setAttribute("aria-expanded",o?"true":"false");m.textContent=o?"Close":"Menu"}
+  m.addEventListener("click",function(){set(!n.classList.contains("open"))});
+  n.querySelectorAll("ul a").forEach(function(a){a.addEventListener("click",function(){set(false)})});
+  addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+  var ids=["work","about","enquire"],links={};
+  ids.forEach(function(id){var a=n.querySelector('a[href$="#'+id+'"]');if(a)links[id]=a});
+  if(window.IntersectionObserver&&document.getElementById("work")){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!links[e.target.id])return;
+      if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].removeAttribute("aria-current")});links[e.target.id].setAttribute("aria-current","true")}})},{rootMargin:"-45% 0px -50% 0px"});
+    ids.forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
 })();
 </script>
 </body>
