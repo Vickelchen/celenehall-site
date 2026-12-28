@@ -121,7 +121,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 .nav .menu{display:none;background:none;border:0;border-radius:0;color:#fff;font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:10px 0;cursor:pointer}
 .nav li a[aria-current="true"]{border-color:rgba(255,255,255,.8)}
 #work,#about,#enquire{scroll-margin-top:68px}
-@media(max-width:700px){
+@media(max-width:900px){
 .nav .menu{display:block}
 .nav ul{position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px;padding:90px max(28px,env(safe-area-inset-left,0px)) 40px;background:#14110F;visibility:hidden;opacity:0;transition:opacity .25s}
 .nav.open ul{visibility:visible;opacity:1}
@@ -137,6 +137,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
     <a class="name" href="../">Celene Hall</a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="navlist">Menu</button>
     <ul id="navlist">
+      <li><a href="../">Home</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#enquire">Contact</a></li>
