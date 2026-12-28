@@ -58,6 +58,13 @@ h1{margin:0;font-family:var(--display);font-style:normal;font-weight:400;font-si
 .work button.cf img{border:1px solid #d9d2c8}
 .row figcaption .d{display:block;margin-top:3px}
 .sd{margin-top:10px!important;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#8a7f75}
+.col{max-width:1100px;margin:0 auto clamp(72px,10vw,150px)}
+.col .cl1{margin:0 0 clamp(14px,2vw,22px);font:400 13px var(--body);letter-spacing:.22em;text-transform:uppercase;color:#6b6058}
+.col h2{margin:0 0 clamp(20px,3vw,36px);font-family:var(--display);font-style:normal;font-weight:400;font-size:clamp(38px,6vw,88px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.col .cs{margin:0 0 clamp(44px,6vw,84px);max-width:46ch;font-size:clamp(18px,1.5vw,22px);line-height:1.65;color:#3a332d}
+.cnote{margin:clamp(28px,4vw,48px) auto 0;max-width:44ch;text-align:center;font-size:15px;line-height:1.6;color:#6b6058}
+.cnote button{display:inline;background:none;border:0;border-radius:0;padding:0;font:inherit;color:#14110F;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.eh{margin:0 0 clamp(40px,5vw,72px);text-align:center;font:400 13px var(--body);letter-spacing:.22em;text-transform:uppercase;color:#6b6058}
 .more{text-align:center;margin:clamp(56px,8vw,110px) 0 0}
 .work .linklike{color:#14110F}
 .row figcaption .t{display:block;margin-bottom:4px;font-family:var(--display);font-style:italic;font-size:clamp(20px,2vw,26px);letter-spacing:0;line-height:1.15;color:#14110F}
@@ -156,11 +163,18 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
   </div>
 </header>
 
-<section class="work" id="work" aria-label="Selected work">
+<section class="work" id="work" aria-label="Work">
   <div class="wrap">
-    <div class="grp" style="margin:0 0 clamp(64px,9vw,130px)"><div class="row">
+    <div class="col">
+      <p class="cl1">Current collection</p>
+      <h2>The Anatomy of Becoming</h2>
+      <p class="cs">The Anatomy of Becoming examines womanhood and the continual negotiation of identity. Through figurative art and symbolism, I explore the psychological, emotional and spiritual sides of becoming, and the experiences that shape how we see ourselves.</p>
+    <div class="grp" style="margin:0"><div class="row">
       <figure style="flex-basis:min(560px,100%)"><button class="z cf" type="button"><img src="../img/art/manus-dei.jpg" width="2996" height="3840" alt="Blue and white drawing of a woman with closed eyes and a soft smile, her face and curls drawn in fine overlapping lines, with two hands reaching toward her on a deep navy ground"></button><figcaption><span class="t">Manus Dei</span><span class="d">2026</span><span class="d">White charcoal and pastel on Artagain</span><span class="d">18 &times; 32 in</span></figcaption></figure>
     </div></div>
+      <p class="cnote">More works from this collection will be released over time. <button type="button" class="js-join">Join the list for early access.</button></p>
+    </div>
+    <h2 class="eh">Earlier Works</h2>
     <div class="pair">
       <button class="z" type="button"><img src="../img/art/pair-left-framed.jpg" width="1237" height="2400" alt="Left panel of a two-panel drawing: a standing figure with raised hands, white on black paper"></button>
       <button class="z" type="button"><img src="../img/art/pair-right-framed.jpg" width="1237" height="2400" alt="Right panel of a two-panel drawing: a figure reaching out a hand, white on black paper"></button>
@@ -253,6 +267,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
   d.addEventListener("click",function(e){if(e.target===d)d.close()});
   document.getElementById("popx").addEventListener("click",function(){d.close()});
   document.getElementById("reopen").addEventListener("click",open);
+  Array.prototype.forEach.call(document.querySelectorAll(".js-join"),function(b){b.addEventListener("click",open)});
   var t=seen();
   if(!t||Date.now()-Number(t)>2592000000||/[?&]popup/.test(location.search)){setTimeout(open,1000)}
   f.addEventListener("submit",function(e){
