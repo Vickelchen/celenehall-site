@@ -177,6 +177,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 .own-pop.done .fine,.own-pop.done .prc{display:none}
 .own-pop .hp{position:absolute;left:-9999px}
 .own-pop.done .row,.own-pop.done .sub{display:none}
+@media(max-width:600px){.own-pop[open]{display:flex;flex-direction:column;max-height:92svh}.own-pop .pic{flex:0 0 96px;min-height:0}.own-pop form{flex:1 1 auto;min-height:0;max-height:none;overflow:auto;padding:22px 24px 24px}.own-pop .x{color:#FBF8F5;text-shadow:0 0 6px rgba(0,0,0,.5)}.own-pop input,.own-pop textarea{font-size:16px}}
 </style>
 </head>
 <body>
@@ -389,7 +390,7 @@ footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12p
 (function(){
   var d=document.getElementById("own"),b=document.getElementById("ownbtn");if(!d||!b)return;
   var f=document.getElementById("oform"),m=document.getElementById("omsg"),s=f.querySelector(".go");
-  b.addEventListener("click",function(){d.showModal()});
+  b.addEventListener("click",function(){d.showModal();d.focus()});
   document.getElementById("ownx").addEventListener("click",function(){d.close()});
   d.addEventListener("click",function(e){if(e.target===d)d.close()});
   f.addEventListener("submit",function(e){e.preventDefault();s.disabled=true;m.textContent="Sending...";
